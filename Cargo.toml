@@ -1,0 +1,8 @@
+[package]
+name = "ara266"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 266 · Hortas Comunitárias — plantio coletivo e colheita dividida, local e privado"
+license = "MIT"
+
+[dependencies]
