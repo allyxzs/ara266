@@ -1,0 +1,7 @@
+#!/bin/sh
+# Lançador local: compila (release) se preciso e executa.
+set -e
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+BIN="$DIR/target/release/ara266"
+if [ ! -x "$BIN" ]; then (cd "$DIR" && cargo build --release --quiet); fi
+exec "$BIN" "$@"
