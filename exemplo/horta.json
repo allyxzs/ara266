@@ -1,0 +1,32 @@
+{
+  "canteiros": [
+    {
+      "id": "A1",
+      "cultura": "abóbora",
+      "area_m2": 10,
+      "idade_dias": 30,
+      "ciclo_dias": 90,
+      "agua_l_semana": 80,
+      "kg_esperado": 60
+    },
+    {
+      "id": "A2",
+      "cultura": "rúcula",
+      "area_m2": 4,
+      "idade_dias": 25,
+      "ciclo_dias": 30,
+      "agua_l_semana": 35,
+      "kg_esperado": 8
+    }
+  ],
+  "voluntarios": [
+    {
+      "nome": "Ana (fictícia)",
+      "horas": 5
+    },
+    {
+      "nome": "Beto (fictício)",
+      "horas": 5
+    }
+  ]
+}
